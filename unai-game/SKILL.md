@@ -1,6 +1,6 @@
 ---
 name: unai-game
-description: Design, implement and critique video game UI and UX, including HUDs, menus, inventories, controller navigation, motion and gameplay feedback. Use also for game concepts, core loops, progression, level design, Blender environment art, greyboxing, playable prototypes, vertical slices and game project architecture across engines, including browser games. Use web design guidance for marketing sites.
+description: Design, implement and critique video game UI and UX, including HUDs, menus, inventories, controller navigation, motion and gameplay feedback. Use also for game concepts, core loops, progression, level design, Blender environment art, game image sets, PS1 character textures, greyboxing, playable prototypes, vertical slices and game project architecture across engines, including browser games. Use web design guidance for marketing sites.
 ---
 
 # UnAI Game
@@ -20,6 +20,12 @@ Choose only the relevant guides. Keep a critique advisory, a plan actionable and
 - For scene flow, code organization, data and persistence, use [project structure](references/structure.md).
 - For critique and substantial implementations, use [playtesting and revision](references/review.md).
 
+## Plan images before production
+
+At the start of a game, level, character or asset-set task, follow [image planning and production](references/image-sets.md). Before detailed modeling or bulk generation, map the intended shots and player actions to specific images, variants and UV requirements. For implementation, create the needed image files, apply them to their intended surfaces and inspect them in context. For planning alone deliver the inventory. Keep small edits scoped to affected assets.
+
+For PS1-style characters default to a cohesive low-poly silhouette with faces and clothing painted or photo-textured directly onto the mesh. Use the multi-view workflow in the image guide. Preserve the requested art direction and readable features.
+
 ## Study other games
 
 For a new menu or visual direction, inspect actual game screens before choosing a style when external research is available and permitted. Use [the game comparison workflow and horror menu example](references/game-research.md). Carry observed composition, typography, lighting and timing into an original design. For small fixes follow the existing game.
@@ -29,6 +35,10 @@ For a new menu or visual direction, inspect actual game screens before choosing 
 For title screens, start menus and generic-looking game UI, apply [the menu composition test](references/menu.md) before implementation and again on the rendered frame. Start with a compelling scene or graphic composition. A dark marketing panel containing a location tag, oversized headline, key legend and bright rectangular start button is a failed default. Recompose the frame before polishing widgets. Preserve explicitly requested layouts and accessibility options.
 
 For new 3D levels, props and menu environments, use [Blender and level finishing](references/blender.md) alongside the level guide. Actively use Blender for custom geometry and editable asset production when implementing finished 3D work unless the brief or pipeline requires another approach. Keep greyboxes for testing. A playable blockout alone does not satisfy a finished environment request. Review the player's view as carefully as the menu camera.
+
+## Check shape, surfaces, light and lettering
+
+For finished 3D work follow the geometry, texture and lighting checks in [Blender and level finishing](references/blender.md). Build recognizable silhouettes beyond stacked blocks. Give distinct visible objects individual texture work. Reuse matching textures for identical objects. Remove unnecessary lights and investigate stray reflections. Make powered signage emit from the correct surfaces. For all visible lettering, including world signs, apply [the typography guidance](references/ui.md) and check it in the final frame.
 
 ## Build and revise
 

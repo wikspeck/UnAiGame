@@ -13,6 +13,12 @@ For each important signal define the source of truth, trigger, location, lifetim
 - **Dialogue and maps.** Keep speaker identity and choices legible over moving scenes. Separate advancing text from selecting a response. Preserve map orientation, selection and zoom when returning from detail.
 - **Results.** Explain the decisive action, consequence and next choice. Make a frequent retry short.
 
+## Give lettering a recognizable voice
+
+Choose type from the world, period and purpose. Compare actual words in two treatments when the direction is open. Shape the title through distinctive letterforms, spacing, line breaks and alignment. For a roadside station, try a custom condensed wordmark with cuts derived from the canopy trim, fixed-width price numerals and a quieter service label. Carry a related detail into menu focus or headings. Avoid default engine text with an outline on every surface.
+
+For world text, design the sign as an object. Fit margins to its frame, align lettering with the substrate and account for viewing angle, fabrication, scale and illumination. Inspect at approach distance and close up. For UI, test the real language, accents, punctuation, numerals and fallback glyphs. Keep body text and prompts readable. If removing glow and distress leaves an anonymous heading, improve the typography itself.
+
 ## Build a coherent screen family
 
 Use shared text styles, spacing, edge treatments and state cues. Let hierarchy change with urgency. Reserve expressive lettering for short phrases. Use readable glyphs for quantities, bindings and descriptions. Test ambiguous digits and actual localized strings. Use shape, text or position alongside color. Provide a backing or outline where scenery breaks contrast.
