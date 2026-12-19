@@ -1,0 +1,4 @@
+interface:
+  display_name: "UnAI Game"
+  short_description: "Design game UI, plan levels and prototype gameplay"
+  default_prompt: "Use $unai-game to design and test a HUD around the main gameplay loop."
