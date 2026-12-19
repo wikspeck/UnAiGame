@@ -1,6 +1,6 @@
 ---
 name: unai-game
-description: Design, implement and critique video game UI and UX, including HUDs, menus, inventories, controller navigation, motion and gameplay feedback. Use also for game concepts, core loops, progression, level design, greyboxing, playable prototypes, vertical slices and game project architecture across engines, including browser games. Use web design guidance for marketing sites.
+description: Design, implement and critique video game UI and UX, including HUDs, menus, inventories, controller navigation, motion and gameplay feedback. Use also for game concepts, core loops, progression, level design, Blender environment art, greyboxing, playable prototypes, vertical slices and game project architecture across engines, including browser games. Use web design guidance for marketing sites.
 ---
 
 # UnAI Game
@@ -23,6 +23,12 @@ Choose only the relevant guides. Keep a critique advisory, a plan actionable and
 ## Study other games
 
 For a new menu or visual direction, inspect actual game screens before choosing a style when external research is available and permitted. Use [the game comparison workflow and horror menu example](references/game-research.md). Carry observed composition, typography, lighting and timing into an original design. For small fixes follow the existing game.
+
+## Direct the title screen and the world together
+
+For title screens, start menus and generic-looking game UI, apply [the menu composition test](references/menu.md) before implementation and again on the rendered frame. Start with a compelling scene or graphic composition. A dark marketing panel containing a location tag, oversized headline, key legend and bright rectangular start button is a failed default. Recompose the frame before polishing widgets. Preserve explicitly requested layouts and accessibility options.
+
+For new 3D levels, props and menu environments, use [Blender and level finishing](references/blender.md) alongside the level guide. Actively use Blender for custom geometry and editable asset production when implementing finished 3D work unless the brief or pipeline requires another approach. Keep greyboxes for testing. A playable blockout alone does not satisfy a finished environment request. Review the player's view as carefully as the menu camera.
 
 ## Build and revise
 
